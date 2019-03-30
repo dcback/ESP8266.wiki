@@ -1,0 +1,1 @@
+[Pinout for Arduino](https://robertoostenveld.nl/wp-content/uploads/2016/09/esp12-fancy-pinout-.png)
